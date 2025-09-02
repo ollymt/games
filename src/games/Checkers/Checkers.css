@@ -1,0 +1,42 @@
+.checkers-game {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(8, 60px);
+    grid-template-rows: repeat(8, 60px);
+}
+
+.square {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 2rem;
+    transition: 0.2s;
+}
+
+.square.light {
+    background: #eee;
+}
+
+.square.dark {
+    background: #555;
+}
+
+.square.selected {
+    outline: 3px solid #facc15;
+}
+
+.square.highlight {
+    background: #4ade80;
+}
+
+.piece {
+    pointer-events: none;
+}
